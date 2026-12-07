@@ -1,0 +1,17 @@
+# Python environment and generated cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local package/cache used during setup
+.pip_lib/
+.pip_tmp/
+
+# Dataset-derived CSVs and image artifacts; keep local, regenerate with scripts
+/outputs/
+
+# Editor/OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
