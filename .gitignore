@@ -6,6 +6,21 @@ __pycache__/
 # Local package/cache used during setup
 .pip_lib/
 .pip_tmp/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Scratch work and trained models
+/work/
+*.pkl
+*.joblib
+
+# Secrets
+.env
+*.env
+
+# Local copies of the SROIE dataset; point SROIE_ROOT outside the repo
+SROIE*/
+/data/
 
 # Dataset-derived CSVs and image artifacts; keep local, regenerate with scripts
 /outputs/
